@@ -1,0 +1,5 @@
+# No subir datos sensibles
+estudiantes.txt
+# Archivos de backend que no funcionan en GitHub Pages
+admin.php
+guardar.php
